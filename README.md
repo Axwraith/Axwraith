@@ -26,11 +26,10 @@
 
 I build web applications and automate the parts of the web that don't have an API.
 
-- 💻 Fullstack developer: Laravel on the backend, Vue and Alpine.js on the front
+- 💻 Fullstack developer: Laravel on the backend and Alpine.js on the front
 - 🕷️ Web scraping and browser automation with Playwright and Puppeteer
 - 🦀 Currently learning **Rust**
 - 💬 Ask me about Laravel, scraping, or automation
-- 📍 Bandung, Indonesia
 
 ## Tech Stack
 
@@ -41,7 +40,7 @@ I build web applications and automate the parts of the web that don't have an AP
 | **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,ts&theme=dark" alt="PHP, Laravel, Node.js, Express, TypeScript" /> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=js,vue,alpinejs,vite,html,css&theme=dark" alt="JavaScript, Vue, Alpine.js, Vite, HTML, CSS" /> |
 | **Database** | <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="MySQL, SQLite" /> |
-| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,git,prometheus,wireguard,rabbitmq&theme=dark" alt="Docker, Git, Prometheus, WireGuard, RabbitMQ" /> |
+| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,git,prometheus,rabbitmq&theme=dark" alt="Docker, Git, Prometheus, RabbitMQ" /> |
 | **Scraping** | <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/puppeteer.png" width="48" alt="Puppeteer" /> <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/playwright.png" width="48" alt="Playwright" /> |
 | **Learning** | <img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" /> |
 
@@ -54,10 +53,7 @@ I build web applications and automate the parts of the web that don't have an AP
 <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Axwraith&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Axwraith&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=Axwraith&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Axwraith&theme=tokyonight" alt="Profile details" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Axwraith&theme=tokyonight&utcOffset=7" alt="Most productive time of day" />
 
 </div>
 
