@@ -4,7 +4,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:1a1b27,60:3d59a1,100:7aa2f7&text=Rudiana%20Rizki%20Alhadi&fontColor=c0caf5&fontSize=42&fontAlignY=36&desc=Fullstack%20Web%20Developer%20%C2%B7%20Web%20Scraping%20Specialist&descAlignY=56&descSize=16" alt="Rudiana Rizki Alhadi - Fullstack Web Developer and Web Scraping Specialist" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=7AA2F7&center=true&vCenter=true&width=560&lines=Building+web+apps+with+Laravel;Scraping+the+web+with+Playwright+%26+Puppeteer;Currently+learning+Rust+%F0%9F%A6%80" alt="Typing animation: Building web apps with Laravel, scraping the web with Playwright and Puppeteer, currently learning Rust" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Building+web+apps+with+Laravel;Scraping+the+web+with+Playwright+%26+Puppeteer;Currently+learning+Rust+%F0%9F%A6%80" alt="Typing animation: Building web apps with Laravel, scraping the web with Playwright and Puppeteer, currently learning Rust" />
 
 <br/><br/>
 
@@ -22,16 +22,26 @@
 
 <br/>
 
-## About
+## 👋 About
 
-I build web applications and automate the parts of the web that don't have an API.
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h3>💻 Build</h3>
+      <p>Fullstack web apps with Laravel on the backend, Vue and Alpine.js on the front.</p>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🕷️ Automate</h3>
+      <p>Web scraping and browser automation with Playwright and Puppeteer.</p>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🦀 Learn</h3>
+      <p>Currently learning Rust. Ask me about Laravel, scraping, or automation.</p>
+    </td>
+  </tr>
+</table>
 
-- 💻 Fullstack developer: Laravel on the backend and Alpine.js on the front
-- 🕷️ Web scraping and browser automation with Playwright and Puppeteer
-- 🦀 Currently learning **Rust**
-- 💬 Ask me about Laravel, scraping, or automation
-
-## Tech Stack
+## 🧰 Tech Stack
 
 <div align="center">
 
@@ -40,24 +50,42 @@ I build web applications and automate the parts of the web that don't have an AP
 | **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,ts&theme=dark" alt="PHP, Laravel, Node.js, Express, TypeScript" /> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=js,vue,alpinejs,vite,html,css&theme=dark" alt="JavaScript, Vue, Alpine.js, Vite, HTML, CSS" /> |
 | **Database** | <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="MySQL, SQLite" /> |
-| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,git,prometheus,rabbitmq&theme=dark" alt="Docker, Git, Prometheus, RabbitMQ" /> |
+| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,git,prometheus,rabbitmq&theme=dark" alt="Docker, Git, Prometheus, RabbitMQ" /> <img src="https://cdn.simpleicons.org/wireguard/88171A" width="40" height="40" alt="WireGuard" /> |
 | **Scraping** | <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/puppeteer.png" width="48" alt="Puppeteer" /> <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/playwright.png" width="48" alt="Playwright" /> |
 | **Learning** | <img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" /> |
 
 </div>
 
-## GitHub Stats
+## 📊 GitHub Stats
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-readme-stats-fast.vercel.app/api?username=Axwraith&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+    </td>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Axwraith&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top languages" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Axwraith&theme=tokyonight" alt="Most commit language" />
+    </td>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Axwraith&theme=tokyonight" alt="Repositories per language" />
+    </td>
+  </tr>
+</table>
+
+## 🎧 Now Playing
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Axwraith&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Axwraith&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top languages" />
-
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Axwraith&theme=tokyonight" alt="Profile details" />
-
+  <a href="https://www.last.fm/user/Axwraith">
+    <img src="https://lastfm.dedomil.workers.dev/Axwraith?dark&spin" alt="Last.fm: what I'm listening to right now, or last played" />
+  </a>
 </div>
 
-## Holopin Badges
+## 🏅 Holopin Badges
 
 <div align="center">
   <a href="https://holopin.io/@spectremelody">
