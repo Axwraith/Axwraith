@@ -1,41 +1,78 @@
-[![An image of @spectremelody's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/spectremelody)](https://holopin.io/@spectremelody)
-<h1 align="center">Hi, I'm Rudiana Rizki Alhadi</h1>
-<h3 align="center">Fullstack Web Developer & Web Scraping Specialists</h3>
+<!-- Draft profile README for Axwraith/Axwraith. Copy this file's content into README.md in that repo. -->
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=spectremelody&label=Profile%20views&color=0e75b6&style=flat" alt="axwraith" /> </p>
+<div align="center">
 
-<p align="center"> <a href="https://github.com/Axwraith"><img src="https://github-profile-trophy.vercel.app/?username=axwraith&theme=tokyonight&column=4&row=2&margin-w=10&margin-h=8&no-frame=true" alt="axwraith" /></a> </p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:1a1b27,60:3d59a1,100:7aa2f7&text=Rudiana%20Rizki%20Alhadi&fontColor=c0caf5&fontSize=42&fontAlignY=36&desc=Fullstack%20Web%20Developer%20%C2%B7%20Web%20Scraping%20Specialist&descAlignY=56&descSize=16" alt="Rudiana Rizki Alhadi - Fullstack Web Developer and Web Scraping Specialist" />
 
-<hr>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=7AA2F7&center=true&vCenter=true&width=560&lines=Building+web+apps+with+Laravel;Scraping+the+web+with+Playwright+%26+Puppeteer;Currently+learning+Rust+%F0%9F%A6%80" alt="Typing animation: Building web apps with Laravel, scraping the web with Playwright and Puppeteer, currently learning Rust" />
 
-<h3 align="left">Languages and Tools:</h3>
+<br/><br/>
 
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Alpine.js](https://img.shields.io/badge/alpinejs-white.svg?style=for-the-badge&logo=alpinedotjs&logoColor=%238BC0D0) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/livewire-%234e56a6.svg?style=for-the-badge&logo=livewire&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Wireguard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white)
+<a href="https://www.linkedin.com/in/rudiana-rizki-alhadi-33250520b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:rudianahadi@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://instagram.com/spectremelody"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://discord.com/users/467911582542725121"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
-<hr>
+<br/>
 
-<h3 align="left">Stats:</h3>
+<img src="https://komarev.com/ghpvc/?username=Axwraith&label=Profile%20views&color=7aa2f7&style=flat-square" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Axwraith?label=Followers&style=flat-square&color=7aa2f7&logo=github" alt="Followers" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=axwraith&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact">
-</p>
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=axwraith&theme=tokyonight&hide_border=false">
-</p>
+</div>
 
-<hr>
+<br/>
 
-- 💭 Ask Me about Laravel Framework
-- 📚 I’m learning **Web Scraping** using:
-  - <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/puppeteer.png" style="width:25px;"> **Puppeteer**
-  - <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/playwright.png" style="width:25px;"> **Playwright**
+## About
 
-<hr>
+I build web applications and automate the parts of the web that don't have an API.
 
-<h3 align="left">Connect with me:</h3>
-<div>
-<a href="https://instagram.com/spectremelody" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-<a href="https://discord.com/users/467911582542725121" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-<a href = "mailto:rudianahadi@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/rudiana-rizki-alhadi-33250520b" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
+- 💻 Fullstack developer: Laravel on the backend, Vue and Alpine.js on the front
+- 🕷️ Web scraping and browser automation with Playwright and Puppeteer
+- 🦀 Currently learning **Rust**
+- 💬 Ask me about Laravel, scraping, or automation
+- 📍 Bandung, Indonesia
+
+## Tech Stack
+
+<div align="center">
+
+| | |
+|:--|:--|
+| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,ts&theme=dark" alt="PHP, Laravel, Node.js, Express, TypeScript" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=js,vue,alpinejs,vite,html,css&theme=dark" alt="JavaScript, Vue, Alpine.js, Vite, HTML, CSS" /> |
+| **Database** | <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="MySQL, SQLite" /> |
+| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,git,prometheus,wireguard,rabbitmq&theme=dark" alt="Docker, Git, Prometheus, WireGuard, RabbitMQ" /> |
+| **Scraping** | <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/puppeteer.png" width="48" alt="Puppeteer" /> <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/playwright.png" width="48" alt="Playwright" /> |
+| **Learning** | <img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" /> |
+
+</div>
+
+## GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Axwraith&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Axwraith&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=Axwraith&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Axwraith&theme=tokyonight" alt="Profile details" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Axwraith&theme=tokyonight&utcOffset=7" alt="Most productive time of day" />
+
+</div>
+
+## Holopin Badges
+
+<div align="center">
+  <a href="https://holopin.io/@spectremelody">
+    <img src="https://holopin.me/spectremelody" alt="My Holopin badge collection" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:7aa2f7,60:3d59a1,100:1a1b27&section=footer" alt="" />
+
 </div>
