@@ -77,11 +77,11 @@
   </tr>
 </table>
 
-## 🎧 Recently Played
+## 🎧 Listening
 
 <div align="center">
   <a href="https://axwraith.github.io">
-    <img src="https://axwraith.github.io/data/nowplaying.svg" alt="Recently Play" />
+    <img src="https://nowplaying.axwraith.workers.dev" alt="Recently Play" />
   </a>
 </div>
 
